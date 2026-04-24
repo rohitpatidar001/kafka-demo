@@ -1,0 +1,15 @@
+
+Start Kafka - 
+
+Easiest way → Docker
+
+Run this in terminal:
+
+docker run -p 9092:9092 apache/kafka
+
+Run Spring Boot App -> KafkaDemoApplication
+
+
+Test API (Postman) -------
+
+curl --location --request POST 'http://localhost:8080/kafka/send?msg=HelloKafka'
