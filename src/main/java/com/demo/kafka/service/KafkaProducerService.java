@@ -13,6 +13,8 @@ public class KafkaProducerService {
     }
 
     public void sendMessage(String message) {
+        System.out.println("Producer method called");
         kafkaTemplate.send("user-topic", message);
+        System.out.println("After send");
     }
 }

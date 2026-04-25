@@ -15,6 +15,7 @@ public class KafkaController {
 
     @PostMapping("/send")
     public String send(@RequestParam String msg) {
+        System.out.println("Controller hit");
         producer.sendMessage(msg);
         return "Message sent to Kafka";
     }
